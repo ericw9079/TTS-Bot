@@ -8,7 +8,7 @@
     "debug": "node debug.js"
   },
   "dependencies": {
-    "@discordjs/opus": "^0.10.0",
+    "@discordjs/opus": "^0.11.0",
     "@discordjs/voice": "^0.19.2",
     "@ericw9079/logger": "^3.0.5",
     "@snazzah/davey": "^0.1.12",
@@ -20,7 +20,7 @@
     "tmi.js": "^1.8.5"
   },
   "overrides": {
-    "tar": "^8.0.0"
+    "tar": "^7.5.4"
   },
   "repository": {
     "type": "git",
