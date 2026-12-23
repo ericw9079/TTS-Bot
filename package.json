@@ -12,11 +12,11 @@
     "@discordjs/voice": "^0.19.2",
     "@ericw9079/logger": "^3.0.5",
     "@snazzah/davey": "^0.1.12",
-    "discord.js": "^14.26.4",
+    "discord.js": "^14.28.1",
     "escape-string-regexp": "^5.0.0",
     "fake-useragent": "^1.0.1",
     "multistream": "^4.1.0",
-    "sodium-native": "^5.1.0",
+    "sodium-native": "^5.3.0",
     "tmi.js": "^1.8.5"
   },
   "overrides": {
